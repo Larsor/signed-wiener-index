@@ -1,6 +1,6 @@
 # Signed Wiener index
 
-**Private source candidate · Lean 4.19.0 · No distribution authorized**
+**Lean 4.19.0 · Kernel-checked proof · Reproduced on Windows**
 
 **AI disclosure.** ChatGPT generated substantial mathematical reasoning, Lean proofs, computational checks and documentation. Claude and Gemini supplied supplementary criticism of earlier work. Lars Ole Ramstad coordinated the research and reproduced the formal verification on Windows. No independent human peer review has taken place. See [Contributions](CONTRIBUTIONS.md).
 
@@ -33,6 +33,6 @@ Start with [Basic](SignedWiener/Basic.lean), [Minimum](SignedWiener/Minimum.lean
 
 ## Verification status
 
-A clean Windows run with Lean 4.19.0 verified the preceding 45-file edition. The verifier confirmed the exact theorem type, all 2,240 visited names including the target, and exactly `propext`, `Classical.choice` and `Quot.sound`. The only subsequent changes are this verification note and the regenerated source manifest. All 23 library modules, tests, verifier, build configuration, toolchain pin and dependency reference are byte-identical to the verified edition. The Windows result records that run and does not certify a separate build of this documentation revision.
+Lars Ole Ramstad reproduced the kernel check on Windows with Lean 4.19.0. The clean build and audit confirmed the exact theorem type, all 2,240 dependency names including the target, and exactly `propext`, `Classical.choice` and `Quot.sound`. The 23 proof modules, verifier, tests, dependency reference and build inputs are unchanged since that run. This evidence concerns the formal statement. Its correspondence with the published problem and the mathematical interpretation remain open to human scrutiny. No claim of priority or academic acceptance is made.
 
 [Reproduce the checks](REPRODUCIBILITY.md) · [Citation and sources](CITATION.md) · [Roles and correspondence](CONTRIBUTIONS.md)

@@ -1,8 +1,10 @@
 # Citation and sources
 
-For a permitted private reference, identify the software by title, date and the SHA-256 of the accompanying SOURCES.sha256 file. A role-based reference is given below. No public repository address, DOI, institutional affiliation or scholarly byline is asserted.
+Cite the exact source revision used. Record the full commit from `git rev-parse HEAD` and the SHA-256 of `SOURCES.sha256`. For an archive without Git metadata, record the manifest digest and the source URL.
 
-> *Signed Wiener index*. Private Lean source candidate, 16 December 2026. Package `signed_wiener_index`, Lean 4.19.0. Theorem `SignedWiener.problem1Solved : SignedWiener.Problem1`. Research Coordinator and Verifier — Lars Ole Ramstad.
+> *Signed Wiener index*. Lean 4.19.0 formalization, package `signed_wiener_index`. Theorem `SignedWiener.problem1Solved : SignedWiener.Problem1`. [Source repository](https://github.com/Larsor/signed-wiener-index). Research Coordinator and Verifier — Lars Ole Ramstad.
+
+This is a software reference. The role credit implies no scholarly byline. See [Contributions](CONTRIBUTIONS.md) for AI involvement and verification scope.
 
 ## Mathematical sources
 
