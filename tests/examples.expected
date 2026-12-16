@@ -1,0 +1,28 @@
+path [-1] W 1
+path [1, 1] W 4
+path [1, -1] W 2
+path [1, -1, 1] W 4
+path [-1, 1, -1, 1] W 6
+order 1 trees 1 signed 1 minimum 0 attainers 1
+order 2 trees 1 signed 2 minimum 1 attainers 2
+order 3 trees 3 signed 12 minimum 2 attainers 6
+order 4 trees 16 signed 128 minimum 4 attainers 24
+order 1 counts () nice signings 1 W 0
+order 2 counts (0,) nice signings 2 W 1
+order 3 counts (1,) nice signings 2 W 2
+order 4 counts (2,) nice signings 2 W 5
+order 5 counts (1, 1) nice signings 2 W 6
+order 6 counts (1, 2) nice signings 2 W 10
+order 7 counts (2, 2) nice signings 2 W 14
+order 8 counts (2, 3) nice signings 2 W 20
+order 9 counts (3, 3) nice signings 2 W 26
+order 10 counts (2, 2, 2) nice signings 6 W 29
+order 13 counts (3, 3, 3) nice signings 6 W 50
+order 16 counts (4, 4, 4) nice signings 6 W 77
+order 26 counts (4, 4, 4, 4, 4) nice signings 20 W 173
+order 30 counts (4, 5, 5, 5, 5) nice signings 20 W 225
+order 31 counts (5, 5, 5, 5, 5) nice signings 20 W 238
+order 36 counts (6, 6, 6, 6, 6) nice signings 20 W 313
+order 37 counts (5, 5, 5, 5, 5, 5) nice signings 20 W 318
+Separate order-30 example outside Definition 3
+order 30 counts (3, 4, 4, 4, 4, 4) nice signings 20 W 222
