@@ -35,4 +35,12 @@ Start with [Basic](SignedWiener/Basic.lean), [Minimum](SignedWiener/Minimum.lean
 
 Lars Ole Ramstad reproduced the kernel check on Windows with Lean 4.19.0. The clean build and audit confirmed the exact theorem type, all 2,240 dependency names including the target, and exactly `propext`, `Classical.choice` and `Quot.sound`. The 23 proof modules, verifier, tests, dependency reference and build inputs are unchanged since that run. This evidence concerns the formal statement. Its correspondence with the published problem and the mathematical interpretation remain open to human scrutiny. No claim of priority or academic acceptance is made.
 
+### External verification — December 2026
+
+Tyler Satchel Orden reported building this Lean project successfully and finding that the proof uses only Lean's three standard axioms. The exact revision he checked was not specified.
+
+This is a reported external reproduction of formal verification, not an independent mathematical proof or a line-by-line review of the argument.
+
+See: [Cyborg Mathematics — Research Record](https://cyborgmathematics.com/record).
+
 [Reproduce the checks](REPRODUCIBILITY.md) · [Citation and sources](CITATION.md) · [Roles and correspondence](CONTRIBUTIONS.md)
